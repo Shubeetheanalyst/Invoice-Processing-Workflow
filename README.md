@@ -2,6 +2,8 @@
 
 An end-to-end automated invoice processing system built with **n8n workflows**, **LlamaIndex**, and **Groq AI**, designed to eliminate manual data entry and streamline financial document processing.
 
+> Built by [Muhammad Sohaib](https://shubeetheanalyst.github.io/), n8n and AI automation developer. Need this set up for your business? [See my n8n automation services](https://shubeetheanalyst.github.io/n8n-automation-services/).
+
 ### ⚡ What it does
 
 * 📁 Automatically triggers when a PDF invoice is uploaded to Google Drive
